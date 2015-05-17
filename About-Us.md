@@ -15,7 +15,7 @@ You will notice some things about our code. We are learning, and appreciating Te
 
 <h4>Features </h4>
 
-* Twitter Authentication
+* Facebook Authentication
 * Twitter API generates topics to search YouTube with
 * YouTube API provides our news content
 * Using Factory Girl Rails, Faker, Guard, and capybara to test
